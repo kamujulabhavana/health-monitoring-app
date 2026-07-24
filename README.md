@@ -1,1 +1,8 @@
 # health-monitoring-app
+This project is a Streamlit-based AI Wellness & Health Monitoring System that predicts a student's burnout risk using a Random Forest Machine Learning model while also providing a comprehensive health assessment. The application analyzes lifestyle factors such as sleep hours, study hours, screen time, water intake, and exercise duration to estimate whether the user has a Low, Medium, or High Burnout Risk.
+
+In addition to burnout prediction, the system collects health-related information including heart rate, daily steps, weight, and height. Using these inputs, it calculates the Body Mass Index (BMI) and generates a Health Score based on healthy lifestyle habits and physical activity. It also evaluates heart rate, activity level, and BMI to identify potential health concerns.
+
+The application provides personalized AI recommendations to help users improve their overall wellness. Suggestions may include increasing sleep duration, drinking more water, exercising regularly, reducing screen time, increasing daily walking, or managing stress when abnormal heart rates are detected. If the user's health indicators are satisfactory, the system displays a positive message encouraging their healthy lifestyle.
+
+The user-friendly interface is built with Streamlit, allowing users to enter health information through sliders and number inputs. A sidebar also displays the machine learning model's accuracy, giving users an indication of the prediction model's performance. Overall, this project combines machine learning, health analytics, and interactive visualization to promote healthier habits and early awareness of burnout risk.
